@@ -10,7 +10,8 @@
 I'm **Mugil**, an Electrical and Electronics Engineering student from India who designs mechanical hardware.
 I model parts and enclosures in **Autodesk Fusion 360**, check them with **Ansys** FEA, and design them to be printed and assembled for real, not only rendered.
 
-- 🔧 Designing print-ready brackets, mounts, couplers and electronics enclosures
+- 🔧 Designing print-ready parts, electronics enclosures and multi-part mechanisms (gearboxes, servo mounts, suspension)
+- 📐 Producing dimensioned engineering drawings for workshops and quotes
 - 🤖 Building **FarmRobo**, an agricultural ground robot, modelled in Fusion 360 and validated in Ansys
 - 📦 Every design ships as STL + STEP + the editable Fusion 360 file
 - 💼 Open to freelance CAD work: custom parts, PCB cases and sketch-to-CAD
@@ -32,6 +33,34 @@ I model parts and enclosures in **Autodesk Fusion 360**, check them with **Ansys
   </tr>
 </table>
 
+
+## Assemblies and mechanisms
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/mugilezhil54-dotcom/nema17-gearbox-9to1"><img src="https://raw.githubusercontent.com/mugilezhil54-dotcom/nema17-gearbox-9to1/main/images/02_gear_train_lid_off.jpg" alt="9:1 NEMA 17 gearbox with lid removed"></a>
+      <h3><a href="https://github.com/mugilezhil54-dotcom/nema17-gearbox-9to1">9:1 NEMA 17 Gearbox</a></h3>
+      Two-stage spur reducer, true involute teeth (m1.25, 20°), 608 bearing output. Mesh-checked through 60° of rotation.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/mugilezhil54-dotcom/farmrobo-wheel-module"><img src="https://raw.githubusercontent.com/mugilezhil54-dotcom/farmrobo-wheel-module/main/images/01_module_outside_iso.jpg" alt="Suspended robot wheel module"></a>
+      <h3><a href="https://github.com/mugilezhil54-dotcom/farmrobo-wheel-module">Suspended Robot Wheel</a></h3>
+      Trailing-arm drive wheel for FarmRobo: PLA rim, TPU tyre, JGA25 motor clamp, coil-over shock. +10/−14 mm travel.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/mugilezhil54-dotcom/pan-tilt-camera-mount"><img src="https://raw.githubusercontent.com/mugilezhil54-dotcom/pan-tilt-camera-mount/main/images/01_assembly_iso.jpg" alt="Pan-tilt camera mount"></a>
+      <h3><a href="https://github.com/mugilezhil54-dotcom/pan-tilt-camera-mount">Pan-Tilt Camera Mount</a></h3>
+      Two-servo SG90 mount with 1/4" camera slot. Tilt swept ±90° with zero collisions.
+    </td>
+  </tr>
+</table>
+
+## Engineering drawings
+
+<a href="https://github.com/mugilezhil54-dotcom/3d-printable-parts/blob/main/nema17-motor-bracket/NEMA17_Motor_Bracket_Drawing.pdf"><img src="https://raw.githubusercontent.com/mugilezhil54-dotcom/3d-printable-parts/main/nema17-motor-bracket/NEMA17_Motor_Bracket_Drawing.jpg" alt="A3 engineering drawing of the NEMA 17 motor bracket" width="70%"></a>
+
+A3 sheet, first-angle projection: dimensioned views, tolerances on fit-critical features (ISO 2768-m general), notes and title block. **[View the PDF](https://github.com/mugilezhil54-dotcom/3d-printable-parts/blob/main/nema17-motor-bracket/NEMA17_Motor_Bracket_Drawing.pdf)**
 
 ## Parts I've designed
 
@@ -57,6 +86,8 @@ I model parts and enclosures in **Autodesk Fusion 360**, check them with **Ansys
 | **Electronics enclosure** | Board model or dimensions, ports to expose | Base + lid with standoffs, cutouts and vents, ready to print |
 | **Brackets and mounts** | Measurements, photo or sketch | A strong, printable part sized to your hardware |
 | **Sketch to CAD** | Hand drawing or photo of a part | Clean parametric Fusion 360 model + STEP |
+| **Assemblies and mechanisms** | Your idea, motor or hardware list | Multi-part design checked for interference and motion |
+| **Engineering drawings** | A part or model | Dimensioned A3/A4 drawing with tolerances and title block (PDF) |
 | **Print fixes** | An STL or part that doesn't fit | Corrected model with proper clearances |
 
 ## How I work
